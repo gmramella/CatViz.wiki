@@ -1,76 +1,86 @@
-**Objeto**
+**Object / Objeto**
+
 * https://pt.wikipedia.org/wiki/Objeto_(teoria_das_categorias)
 
-**Morfismo**
+**Morphism / Morfismo**
+
 * https://pt.wikipedia.org/wiki/Morfismo_(teoria_das_categorias)
 
-**Categoria**
-* https://pt.wikipedia.org/wiki/Categoria_(teoria_das_categorias)
+**Category / Categoria**
 * https://en.wikipedia.org/wiki/Category_(mathematics)
+* https://pt.wikipedia.org/wiki/Categoria_(teoria_das_categorias)
 
-**Objeto inicial**
-* https://pt.wikipedia.org/wiki/Objeto_inicial
+**Initial object / Objeto inicial**
 * https://en.wikipedia.org/wiki/Initial_and_terminal_objects
-
-**Objeto terminal**
 * https://pt.wikipedia.org/wiki/Objeto_inicial
-* https://en.wikipedia.org/wiki/Initial_and_terminal_objects
 
-**Monomorfismo**
-* https://pt.wikipedia.org/wiki/Monomorfismo_(teoria_das_categorias)
+**Terminal object / Objeto terminal**
+* https://en.wikipedia.org/wiki/Initial_and_terminal_objects
+* https://pt.wikipedia.org/wiki/Objeto_inicial
+
+**Monomorphism / Monomorfismo**
 * https://en.wikipedia.org/wiki/Monomorphism
+* https://pt.wikipedia.org/wiki/Monomorfismo_(teoria_das_categorias)
 
-**Epimorfismo**
-* https://pt.wikipedia.org/wiki/Epimorfismo_(teoria_das_categorias)
+**Epimorphism / Epimorfismo**
 * https://en.wikipedia.org/wiki/Epimorphism
+* https://pt.wikipedia.org/wiki/Epimorfismo_(teoria_das_categorias)
 
-**Isomorfismo**
-* https://pt.wikipedia.org/wiki/Isomorfismo_(teoria_das_categorias)
+**Isomorphism / Isomorfismo**
 * https://en.wikipedia.org/wiki/Isomorphism#Applications
+* https://pt.wikipedia.org/wiki/Isomorfismo_(teoria_das_categorias)
 
-**Limite**
+**Limit / Limite**
+* https://en.wikipedia.org/wiki/Limit_(category_theory)
 * https://pt.wikipedia.org/wiki/Limite_(teoria_das_categorias)
+
+**Colimit / Colimite**
 * https://en.wikipedia.org/wiki/Limit_(category_theory)
 
-**Colimite**
-* https://en.wikipedia.org/wiki/Limit_(category_theory)
 
-**Produto categorial**
-* https://pt.wikipedia.org/wiki/Produto_categorial
+**Product / Produto**
 * https://en.wikipedia.org/wiki/Product_(category_theory)
+* https://pt.wikipedia.org/wiki/Produto_categorial
 
-**Coproduto categorial**
-* https://pt.wikipedia.org/wiki/Coproduto_categorial
+**Coproduct / Coproduto**
 * https://en.wikipedia.org/wiki/Coproduct
+* https://pt.wikipedia.org/wiki/Coproduto_categorial
 
-**Equalizador**
-* https://pt.wikipedia.org/wiki/Equalizador_(teoria_das_categorias)
+**Equalizer / Equalizador**
 * https://en.wikipedia.org/wiki/Equaliser_(mathematics)#In_category_theory
+* https://pt.wikipedia.org/wiki/Equalizador_(teoria_das_categorias)
 
-**Coequalizador**
-* https://pt.wikipedia.org/wiki/Coequalizador_(teoria_das_categorias)
+**Coequalizer / Coequalizador**
 * https://en.wikipedia.org/wiki/Coequalizer
+* https://pt.wikipedia.org/wiki/Coequalizador_(teoria_das_categorias)
 
-**Produto fibrado**
+**Pullback / Produto fibrado**
+* https://en.wikipedia.org/wiki/Pullback_(category_theory)
 * https://pt.wikipedia.org/wiki/Produto_fibrado
 
-**Soma amalgamada**
+**Pushout / Soma amalgamada**
+* https://en.wikipedia.org/wiki/Pushout_(category_theory)
 * https://pt.wikipedia.org/wiki/Soma_amalgamada
 
-**Cone**
+**Cone / Cone**
 * https://en.wikipedia.org/wiki/Cone_(category_theory)
 
-**Cocone**
 
-**Functor**
-* https://pt.wikipedia.org/wiki/Functor
+**Cocone / Cocone**
+
+
+
+**Functor / Funtor**
 * https://en.wikipedia.org/wiki/Functor
+* https://pt.wikipedia.org/wiki/Functor
 
-**Transformação natural**
+**Natural transformation / Transformação natural**
 * https://en.wikipedia.org/wiki/Natural_transformation
 
-**Objeto exponencial**
+
+**Exponential object / Objeto exponencial**
 * https://en.wikipedia.org/wiki/Exponential_object
 
-**Adjunção**
+
+**Adjoint functors / Adjunção**
 * https://en.wikipedia.org/wiki/Adjoint_functors
